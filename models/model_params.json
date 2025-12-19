@@ -1,0 +1,11 @@
+{
+  "feature_order": [
+    "moyenne_ponderee",
+    "matiere_Math\u00e9matiques",
+    "matiere_Physique",
+    " matiere_Anglaisstd_notes",
+    "nb_missing"
+  ],
+  "model_type": "RandomForestRegressor",
+  "rmse": 0.39750471695314515
+}
